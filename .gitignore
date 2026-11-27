@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Project data and large outputs (not tracked)
+data/
+*.h5ad
+*.tif
+*.tiff
+
